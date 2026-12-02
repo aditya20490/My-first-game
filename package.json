@@ -1,0 +1,3 @@
+{"name":"pine-hollow","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},
+"dependencies":{"three":"^0.160.0","@capacitor/core":"^6.1.0","@capacitor/android":"^6.1.0"},
+"devDependencies":{"vite":"^5.4.0","@capacitor/cli":"^6.1.0"}}
